@@ -1,0 +1,17 @@
+[{
+    "id":"1",
+    "username":"hola",
+    "followers":12355,
+    "followimg":55321,
+    "posts":[
+        {
+            "id":"p1",
+            "content":"i dont know what to write...",
+            "likes":124,
+            "image":"https://assets.bonappetit.com/photos/5c62e4a3e81bbf522a9579ce/16:9/w_4000,h_2250,c_limit/milk-bread.jpg",
+            "comments":[
+            {"id":"c1","text":"bread"}
+            ]
+        }
+    ] 
+}]
